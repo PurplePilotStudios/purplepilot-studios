@@ -25,8 +25,8 @@ window.PURPLEPILOT_CONFIG = {
       eyebrow: "BUILD & SURVIVE",
       type: "Sandbox survival game",
       description: "Customize a miniature map, then face survival challenges in the world you create.",
-      status: "link-pending",
-      url: "", // Add the verified Roblox experience URL before enabling Play.
+      status: "playable",
+      url: "https://www.roblox.com/games/124006984931203/Survive-My-Map",
       art: "survive",
       featured: false,
     },
