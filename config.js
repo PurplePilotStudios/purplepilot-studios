@@ -12,14 +12,24 @@ window.PURPLEPILOT_CONFIG = {
     communityUrl: "https://www.roblox.com/share/g/487500166", // Official PurplePilot Studios Roblox community.
   },
   socials: [
-    // TikTok stays hidden until its account is rebranded and the handle is confirmed.
-    { name: "TikTok", handle: "@purplepilotstudios", url: "", plannedUrl: "https://www.tiktok.com/@purplepilotstudios" },
+    { name: "TikTok", handle: "@purplepilotstudios", url: "https://www.tiktok.com/@purplepilotstudios" },
     { name: "Instagram", handle: "@purplepilotstudios", url: "https://www.instagram.com/purplepilotstudios/" },
     { name: "YouTube", handle: "@PurplePilotStudios", url: "https://www.youtube.com/@PurplePilotStudios" },
   ],
   // Platform-specific Roblox campaigns. These are for posting on each platform.
   // Website Play buttons should eventually use separately generated Website campaigns.
   games: [
+    {
+      id: "survive-my-map",
+      name: "Survive My Map",
+      eyebrow: "BUILD & SURVIVE",
+      type: "Sandbox survival game",
+      description: "Customize a miniature map, then face survival challenges in the world you create.",
+      status: "link-pending",
+      url: "", // Add the verified Roblox experience URL before enabling Play.
+      art: "survive",
+      featured: false,
+    },
     {
       id: "type-your-power-weapon",
       name: "Type Your Power + Weapon",
@@ -98,7 +108,7 @@ window.PURPLEPILOT_CONFIG = {
   ],
   announcement: {
     eyebrow: "STUDIO UPDATE",
-    title: "Four ways to play. More on the way.",
-    body: "Play Type Your Power + Weapon, Christmas Obby 2026, Arcade Experience, and a featured community game. New experiences are on the way.",
+    title: "Build, battle and play.",
+    body: "Discover Survive My Map, Type Your Power + Weapon, Arcade Experience, Christmas Obby 2026, and a featured community game. Follow our studio for game updates.",
   },
 };

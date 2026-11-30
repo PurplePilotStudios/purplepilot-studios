@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /feedback-test.html
+Sitemap: https://purplepilotstudios.pages.dev/sitemap.xml

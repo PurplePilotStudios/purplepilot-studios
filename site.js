@@ -23,22 +23,25 @@
     christmas: '<div class="snow-hill"></div><div class="platform platform-one"></div><div class="platform platform-two"></div><div class="platform platform-three"></div><div class="pine pine-one"></div><div class="pine pine-two"></div>',
     arcade: '<div class="arcade-cabinet cab-one"></div><div class="arcade-cabinet cab-two"></div>',
     power: '<div class="power-glow"></div><div class="power-spark power-spark-one">⚡</div><div class="power-spark power-spark-two">✦</div>',
-    future: '<div class="future-star">✳</div>'
+    future: '<div class="future-star">✳</div>',
+    survive: '<div class="future-star">✳</div>'
   };
 
   const titles = {
     christmas: 'CHRISTMAS<br>OBBY',
     arcade: 'ARCADE',
     power: 'TYPE YOUR<br>POWER',
-    future: 'NEXT UP'
+    future: 'NEXT UP',
+    survive: 'SURVIVE<br>MY MAP'
   };
 
   const grid = document.getElementById('game-grid');
+  const renderedCards = document.createDocumentFragment();
   cfg.games.forEach(game => {
     const card = element('article', 'game-card');
     card.id = 'game-' + game.id;
     const artType = Object.hasOwn(artMarkup, game.art) ? game.art : 'future';
-    const art = element('div', `card-art art-${artType}`);
+    const art = element('div', `card-art art-${artType === 'survive' ? 'future' : artType}`);
     // Only fixed, authored HTML fragments are inserted; config fields use textContent.
     art.innerHTML = artMarkup[artType] + `<span class="card-art-title">${titles[artType]}</span>`;
     art.appendChild(element('span', 'card-flag', game.eyebrow || 'PURPLEPILOT'));
@@ -79,8 +82,9 @@
     controls.append(share, feedback);
     body.appendChild(controls);
     card.append(art, body);
-    grid.appendChild(card);
+    renderedCards.appendChild(card);
   });
+  grid.replaceChildren(renderedCards);
 
   const announcement = cfg.announcement || {};
   if (announcement.eyebrow) document.getElementById('announcement-eyebrow').textContent = '02 / ' + announcement.eyebrow;
