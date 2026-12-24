@@ -1,149 +1,110 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#0b0715" />
-  <meta name="description" content="Discover original Roblox games from PurplePilot Studios: Survive My Map, Type Your Power + Weapon, Arcade Experience and Christmas Obby 2026." />
-  <link rel="canonical" href="https://purplepilotstudios.pages.dev/" />
-  <meta name="robots" content="index, follow" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="PurplePilot Studios | Roblox Games" />
-  <meta name="twitter:description" content="Discover original Roblox games from PurplePilot Studios: Survive My Map, Type Your Power + Weapon, Arcade Experience and Christmas Obby 2026." />
-  <meta name="twitter:image" content="https://purplepilotstudios.pages.dev/assets/studio-logo.webp" />
-  <meta property="og:title" content="PurplePilot Studios | Play Something New" />
-  <meta property="og:description" content="Discover original Roblox games from PurplePilot Studios: Survive My Map, Type Your Power + Weapon, Arcade Experience and Christmas Obby 2026." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://purplepilotstudios.pages.dev/" />
-  <meta property="og:image" content="https://purplepilotstudios.pages.dev/assets/studio-logo.webp" />
-  <link rel="icon" type="image/png" href="assets/favicon.png" />
-  <link rel="apple-touch-icon" href="assets/favicon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <title>PurplePilot Studios | Original Roblox Games</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PurplePilot Studios: Roblox games</title>
+  <meta name="description" content="Play the Roblox games by PurplePilot Studios: Type Your Power + Weapon, Survive My Map!, Arcade Experience and Christmas Obby 2026.">
+  <meta name="theme-color" content="#5b2be0">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://purplepilotstudios.pages.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://purplepilotstudios.pages.dev/">
+  <meta property="og:title" content="PurplePilot Studios: Roblox games">
+  <meta property="og:description" content="Type a power. Build a map. Win the arcade. Play our Roblox games.">
+  <meta property="og:image" content="https://purplepilotstudios.pages.dev/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="preload" href="assets/rubik.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
   <script defer src="config.js"></script>
   <script defer src="site.js"></script>
-  <script defer src="engagement.js"></script>
 </head>
 <body>
-  <div class="site-bg" aria-hidden="true"></div>
-  <header class="site-header" id="top">
-    <nav class="nav shell" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="PurplePilot Studios, back to top">
-        <img src="assets/mark.webp" alt="" class="brand-icon" width="46" height="46" />
-        <span class="brand-wordmark"><strong>PURPLE<span>PILOT</span></strong><small>STUDIOS</small></span>
-      </a>
-      <div class="nav-links">
-        <a href="#games">Games</a>
-        <a href="#clips">Clips</a>
-        <a href="#feedback">Feedback</a>
-        <a href="#studio">Our studio</a>
-      </div>
-      <a class="nav-cta" href="#games">Explore games <span aria-hidden="true">↗</span></a>
+  <a class="skip" href="#games">Skip to the games</a>
+
+  <header class="top" id="top">
+    <a class="brand" href="#top"><img src="assets/mark.webp" alt="" width="44" height="44"><span>PurplePilot Studios</span></a>
+    <nav aria-label="Main">
+      <a href="#games">Games</a>
+      <a href="#videos">Videos</a>
+      <a class="wide-only" href="#follow">Follow</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero shell" aria-labelledby="hero-title">
-      <div class="hero-left">
-        <div class="eyebrow"><span class="live-dot"></span> INDEPENDENT ROBLOX GAME STUDIO</div>
-        <h1 id="hero-title">PLAY<br/>SOMETHING<br/><em>NEW<span class="period">.</span></em></h1>
-        <p class="hero-description">A growing universe of original Roblox experiences. Built with imagination, a little AI, and a lot of love for games.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#games">Explore our games <span aria-hidden="true">↗</span></a>
-          <a class="button button-ghost" href="#studio">Meet the studio <span aria-hidden="true">↓</span></a>
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">We make Roblox games.</h1>
+      <p class="hero-lead">Try one right here. Type a power and press GO.</p>
+      <form class="toy" id="toy" autocomplete="off">
+        <label for="toy-word">Type your power</label>
+        <input id="toy-word" name="word" type="text" maxlength="18" placeholder="lightning" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go">
+        <button type="submit">GO</button>
+      </form>
+      <img class="hero-picture sticker" id="toy-picture" src="assets/games/lightning-780.webp" srcset="assets/games/lightning-780.webp 780w, assets/games/lightning-1280.webp 1280w" sizes="(min-width: 900px) 640px, 100vw" width="1280" height="720" alt="A Roblox character with a glowing sword shoots lightning from one hand" fetchpriority="high">
+      <div class="hero-after">
+        <p id="toy-answer" role="status">Try <button type="button" data-word="shark">shark</button>, <button type="button" data-word="cow">cow</button> or <button type="button" data-word="lightning">lightning</button>.</p>
+        <a class="play" id="toy-play" href="https://www.roblox.com/games/123407360427499/Type-Your-Power-Weapon" target="_blank" rel="noopener noreferrer">Play it on Roblox</a>
+      </div>
+    </section>
+
+    <div id="season"></div>
+
+    <section class="games shell" id="games" aria-labelledby="games-title">
+      <h2 id="games-title">Our games</h2>
+      <div id="game-list"></div>
+      <noscript>
+        <ul class="plain-list">
+          <li><a href="https://www.roblox.com/games/123407360427499/Type-Your-Power-Weapon">Type Your Power + Weapon</a>: type one word for your power and one for your weapon.</li>
+          <li><a href="https://www.roblox.com/games/124006984931203/Survive-My-Map">Survive My Map!</a>: build your own map, then try to survive on it.</li>
+          <li><a href="https://www.roblox.com/games/120599866431369/Arcade-Experience">Arcade Experience</a>: 49 games in one arcade.</li>
+          <li><a href="https://www.roblox.com/games/71224004487082/Christmas-Obby-2026">Christmas Obby 2026</a>: jump across presents and candy canes.</li>
+        </ul>
+      </noscript>
+    </section>
+
+    <section class="videos" id="videos" aria-labelledby="videos-title">
+      <h2 class="shell" id="videos-title">Watch</h2>
+      <div class="clips" id="clip-list" tabindex="0" role="group" aria-label="Videos, swipe sideways for more"></div>
+      <p class="shell"><a class="text-link" href="https://www.youtube.com/@PurplePilotStudios" target="_blank" rel="noopener noreferrer">More on YouTube</a></p>
+    </section>
+
+    <section class="follow" id="follow" aria-labelledby="follow-title">
+      <div class="shell follow-grid">
+        <div>
+          <h2 id="follow-title">Follow us</h2>
+          <p id="follow-text">New games, updates and videos show up here first.</p>
         </div>
-        <div class="hero-micro"><span class="star-symbol">✦</span> SMALL WORLDS. BIG FUN. <span class="micro-line"></span> EST. 2026</div>
-      </div>
-      <div class="hero-art" aria-label="PurplePilot Studios logo">
-        <div class="hero-art-glow" aria-hidden="true"></div>
-        <span class="floating-label float-top">CREATIVITY <span>+</span> AI</span>
-        <div class="logo-frame"><img src="assets/studio-logo.webp" alt="PurplePilot Studios winged PP logo" width="530" height="530" /></div>
-        <span class="floating-label float-bottom"><span class="tiny-spark">✦</span> MADE TO BE PLAYED</span>
-        <div class="hero-star star-one" aria-hidden="true">✧</div>
-        <div class="hero-star star-two" aria-hidden="true">✦</div>
+        <ul class="links" id="social-links"></ul>
       </div>
     </section>
 
-    <div class="strip" aria-hidden="true"><div>ROBLOX GAMES <span>✦</span> ORIGINAL EXPERIENCES <span>✦</span> MADE WITH IMAGINATION <span>✦</span> ROBLOX GAMES <span>✦</span> ORIGINAL EXPERIENCES <span>✦</span> MADE WITH IMAGINATION</div></div>
-
-    <section class="games-section shell" id="games" aria-labelledby="games-title">
-      <div class="section-topline"><span class="mini-label">01 / THE GAMES</span><span class="right-note">FIND YOUR NEXT FAVORITE ↘</span></div>
-      <div class="section-heading"><div><h2 id="games-title">THE <span>PLAYLIST.</span></h2><p>Every game, one home. Pick your next adventure.</p></div><span class="section-mark" aria-hidden="true">✳</span></div>
-      <div id="game-grid" class="game-grid" aria-live="polite">
-        <article class="game-card" id="game-survive-my-map"><div class="card-body"><h3>Survive My Map</h3><p class="game-description">Customize a miniature map, then face survival challenges in the world you create.</p><a class="card-action active" href="https://www.roblox.com/games/124006984931203/Survive-My-Map" target="_blank" rel="noopener noreferrer">Play on Roblox ↗</a></div></article>
-        <article class="game-card" id="game-type-your-power-weapon"><div class="card-body"><h3>Type Your Power + Weapon</h3><p class="game-description">Choose your power, pick your weapon, and take on the competition.</p><a class="card-action active" href="https://www.roblox.com/join/vswln" target="_blank" rel="noopener noreferrer">Play on Roblox ↗</a></div></article>
-        <article class="game-card" id="game-christmas-obby"><div class="card-body"><h3>Christmas Obby 2026</h3><p class="game-description">A festive obstacle-course adventure.</p><a class="card-action active" href="https://www.roblox.com/games/71224004487082/Christmas-Obby-2026" target="_blank" rel="noopener noreferrer">Play on Roblox ↗</a></div></article>
-        <article class="game-card" id="game-arcade-experience"><div class="card-body"><h3>Arcade Experience</h3><p class="game-description">Explore a growing arcade packed with different games, challenges, and rewards.</p><a class="card-action active" href="https://www.roblox.com/join/jpsch" target="_blank" rel="noopener noreferrer">Play on Roblox ↗</a></div></article>
-        <article class="game-card" id="game-community-game-0tcsw"><div class="card-body"><h3>Community Game</h3><p class="game-description">A Roblox experience from a friend of PurplePilot Studios.</p><a class="card-action active" href="https://www.roblox.com/join/0tcsw" target="_blank" rel="noopener noreferrer">Play on Roblox ↗</a></div></article>
-      </div>
-    </section>
-
-    <section class="engage-section shell" id="clips" aria-labelledby="clips-title">
-      <div class="section-topline"><span class="mini-label">WATCH / GAMEPLAY</span><span class="right-note">SEE THE ACTION ↘</span></div>
-      <div class="section-heading"><div><h2 id="clips-title">IN <span>ACTION.</span></h2><p>Trailers, gameplay and highlights from PurplePilot Studios.</p></div></div>
-      <div id="clip-filters" class="engage-filters" aria-label="Filter videos by game" hidden></div>
-      <div id="clip-grid" class="clip-grid"></div>
-      <div id="clip-empty" class="engage-panel"><h3>More gameplay clips coming soon.</h3><p>Watch our latest videos on YouTube while we build the gallery.</p><a class="text-link" href="https://www.youtube.com/@PurplePilotStudios" target="_blank" rel="noopener noreferrer">Visit our YouTube channel ↗</a></div>
-      <noscript>Enable JavaScript to browse the video gallery.</noscript>
-    </section>
-
-    <section class="update-section" id="updates" aria-labelledby="update-title">
-      <div class="shell update-layout">
-        <div class="update-visual" aria-hidden="true">
-          <div class="update-rings"><span></span><span></span><span></span></div>
-          <div class="update-center">✳</div>
-          <span class="orbit-label orbit-one">CREATE</span><span class="orbit-label orbit-two">PLAY</span><span class="orbit-label orbit-three">REPEAT</span>
-        </div>
-        <div class="update-copy">
-          <span id="announcement-eyebrow" class="mini-label">02 / STUDIO UPDATE</span>
-          <h2 id="update-title">ALWAYS<br/><span>BUILDING.</span></h2>
-          <p id="announcement-body">We're building more games. Follow our studio for what's next.</p>
-          <div id="update-actions" class="update-actions"><a href="#games" class="text-link">See the games <span aria-hidden="true">↗</span></a></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="about-section shell" id="studio" aria-labelledby="about-title">
-      <div class="section-topline"><span class="mini-label">03 / ABOUT US</span><span class="right-note">THE PEOPLE BEHIND THE PIXELS ↘</span></div>
-      <div class="about-grid">
-        <div class="about-copy"><h2 id="about-title">IDEAS ARE<br/><span>MEANT TO</span><br/>BE PLAYED.</h2></div>
-        <div class="about-details"><p>We're <strong>PurplePilot Studios</strong> — an independent Roblox studio experimenting with new ideas, fun mechanics, and AI-assisted creation.</p><p>One home for our games, our latest releases, and everything we're building next.</p><div class="pill-row"><span>ROBLOX</span><span>CREATIVITY</span><span>AI-ASSISTED</span></div></div>
-      </div>
-    </section>
-
-    <section class="engage-section feedback-section shell" id="feedback" aria-labelledby="feedback-title">
-      <div class="section-topline"><span class="mini-label">PLAYER VOICE</span><span class="right-note">HELP US IMPROVE ↘</span></div>
-      <div class="section-heading"><div><h2 id="feedback-title">YOUR <span>IDEAS.</span></h2><p>Found a bug? Have a new game idea? Tell us what you think.</p></div></div>
-      <div class="engage-panel">
-        <p>Feedback is private, not a public comment. Do not include names, ages, Roblox usernames, contact details, passwords or other personal information about yourself or anyone else. If you are under 13, do not submit feedback. The studio uses the selected game, category, message, submission time and review status to improve its games. Cloudflare hosts the form and processes technical request data for security, including through Turnstile verification.</p>
-        <button type="button" class="button button-primary" id="feedback-open">Open feedback form ↗</button>
-        <p id="feedback-status" role="status" aria-live="polite"></p>
-        <form id="feedback-form" hidden>
-          <label for="feedback-game">Game</label><select id="feedback-game" name="game"><option value="studio">Studio / website / new game idea</option></select>
-          <label for="feedback-kind">Feedback type</label><select id="feedback-kind" name="category" required><option value="idea">Idea or feature request</option><option value="bug">Bug report</option><option value="feedback">General feedback</option></select>
-          <label for="feedback-message">What should we know?</label><textarea id="feedback-message" name="message" rows="5" minlength="10" maxlength="1000" required placeholder="For a bug, describe what happened and how to reproduce it. No personal information."></textarea>
-          <small>10–1,000 characters. Messages are stored privately for studio review, not published. Please do not submit if you are under 13.</small>
-          <div id="feedback-challenge"></div>
-          <button type="submit" class="button button-primary" id="feedback-submit" disabled>Send feedback</button>
-        </form>
-        <noscript>Feedback requires JavaScript.</noscript>
-      </div>
-    </section>
-
-    <section class="connect shell" aria-labelledby="connect-title">
-      <div class="connect-inner">
-        <div><span class="mini-label">STAY IN THE LOOP</span><h2 id="connect-title">LET'S STAY<br/><em>CONNECTED.</em></h2><p>New games, updates, and experiments. All in one place.</p></div>
-        <div id="social-links" class="social-links" aria-label="Studio social media links"><span class="muted-social">Our social profiles are being connected.</span></div>
-      </div>
+    <!-- Stays hidden until the feedback inbox is switched on in Cloudflare (see README). -->
+    <section class="feedback shell" id="feedback" aria-labelledby="feedback-title" hidden>
+      <h2 id="feedback-title">Tell us</h2>
+      <p>Found a bug? Got an idea? Only the studio reads this. Don't write names, ages, Roblox usernames, contact details or passwords. If you are under 13, please don't send feedback.</p>
+      <button type="button" class="play" id="feedback-open">Write to us</button>
+      <p id="feedback-status" role="status"></p>
+      <form id="feedback-form" hidden>
+        <label for="feedback-game">Which game?</label>
+        <select id="feedback-game" name="game"><option value="studio">The studio, this site or a new idea</option></select>
+        <label for="feedback-kind">What is it?</label>
+        <select id="feedback-kind" name="category" required><option value="idea">An idea</option><option value="bug">A bug</option><option value="feedback">Something else</option></select>
+        <label for="feedback-message">Your message</label>
+        <textarea id="feedback-message" name="message" rows="5" minlength="10" maxlength="1000" required placeholder="What happened, and how can we make it happen again?"></textarea>
+        <small>10 to 1,000 characters. Messages are stored privately and are not published. Cloudflare hosts this form and checks that you are not a robot.</small>
+        <div id="feedback-challenge"></div>
+        <button type="submit" class="play" id="feedback-submit" disabled>Send</button>
+      </form>
     </section>
   </main>
 
-  <footer class="site-footer shell">
-    <div class="footer-left"><img src="assets/mark.webp" alt="" width="36" height="36" /><div><strong>PURPLEPILOT STUDIOS</strong><small>SMALL WORLDS. BIG FUN.</small></div></div>
-    <div class="footer-right"><span>© <span id="year">2026</span> PurplePilot Studios.</span><span>Independent studio. Not affiliated with Roblox.</span></div>
+  <footer class="shell">
+    <p><strong>PurplePilot Studios</strong> <span id="about">An independent studio. We build games with friends, a lot of ideas and some help from AI.</span></p>
+    <p class="small">© <span id="year">2026</span> PurplePilot Studios. Not affiliated with Roblox. The characters in our pictures use avatar models from the <a href="https://github.com/Roblox/creator-docs">Roblox Creator Docs</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
   </footer>
 </body>
 </html>
