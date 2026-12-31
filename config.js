@@ -55,6 +55,17 @@ window.PURPLEPILOT_CONFIG = {
       season: { from: "2026-12-01", until: "2027-01-06", title: "Merry Christmas!" },
     },
     {
+      id: "nightmare-folklore",
+      name: "Nightmare Folklore",
+      type: "Horror",
+      description: "Go to bed with your friends and survive the nightmare. Every level is a scary folktale, like La Llorona.",
+      status: "playable",
+      url: "https://www.roblox.com/games/89493541865652/Nightmare-Folklore",
+      thumbnail: "assets/games/nightmare-folklore-1280.webp",
+      thumbnailSmall: "assets/games/nightmare-folklore-780.webp",
+      alt: "A creepy clown with a stitched smile looms behind a scared Roblox character",
+    },
+    {
       id: "type-your-power-weapon",
       name: "Type Your Power + Weapon",
       type: "Battle game",
